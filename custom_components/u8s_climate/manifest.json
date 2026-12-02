@@ -1,0 +1,11 @@
+{
+  "domain": "u8s_climate",
+  "name": "U8S 地冷温控器",
+  "codeowners": ["@xiaoyi"],
+  "config_flow": true,
+  "documentation": "https://github.com/your/u8s_climate",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/your/u8s_climate/issues",
+  "requirements": ["pymodbus>=3.6.0"],
+  "version": "1.0.0"
+}
