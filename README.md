@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="U8S 地冷温控器" width="300">
+</p>
+
 # U8S 地冷温控器 · Home Assistant 集成（Modbus TCP）
 
 基于《控制器通讯协议.xlsx》（型号 U8Swifi-HDYH1 / U8S-DP，直流无刷一体式 + 485 + WiFi 地冷控制器），通过 **Modbus TCP** 接入 Home Assistant，支持一次配置最多 8 台设备（从站地址 1–8 可任意配置）。

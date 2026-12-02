@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/logo.png" alt="U8S 地冷温控器" width="300">
+</p>
+
 # U8S 地冷温控器
 
 将 **U8S（U8Swifi-HDYH1 / U8S-DP）** 直流无刷一体式地冷控制器通过 **Modbus TCP** 接入 Home Assistant，一次配置最多 **8 台设备**。
